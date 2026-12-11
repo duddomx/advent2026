@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """
 rgbrgbrgbr -> 3
 ?rv        -> 2
