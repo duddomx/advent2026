@@ -1,6 +1,7 @@
-Le mie soluzioni per l'Advent Of Code 2026
+Le mie soluzioni per l'Advent Of Code 2026.
+
 Non sto risolvendo i problemi usando un unico linguaggio,
-bensì quello che mi sembra più adatto a risolverlo nel modo
+bensì quello che mi sembra più adatto a farlo nel modo
 più semplice e veloce.
 
 ## Linguaggi:
